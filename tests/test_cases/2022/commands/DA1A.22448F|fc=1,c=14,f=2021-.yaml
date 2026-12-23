@@ -1,0 +1,11 @@
+command_id: DA1A.22448F|fc=1,c=14,f=2021-
+test_cases:
+- expected_values:
+    YUKONXL_ODO: 209678
+  response: 142AF11A0762448F00CCC380
+- expected_values:
+    YUKONXL_ODO: 209682
+  response: 142AF11A0762448F00CCC480
+- expected_values:
+    YUKONXL_ODO: null
+  response: 142AF11A0762448F0FFFFFFF

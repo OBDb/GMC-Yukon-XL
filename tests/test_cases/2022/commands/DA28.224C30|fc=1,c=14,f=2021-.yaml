@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     YUKONXL_LNG_G: 0
   response: 142AF12805624C300000
+- expected_values:
+    YUKONXL_LNG_G: -0.01911
+  response: 142AF12805624C30FFF4
+- expected_values:
+    YUKONXL_LNG_G: -0.01274
+  response: 142AF12805624C30FFF8
+- expected_values:
+    YUKONXL_LNG_G: -0.00637
+  response: 142AF12805624C30FFFC

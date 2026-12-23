@@ -1,6 +1,15 @@
 command_id: DA11.220010|fc=1,c=14,f=2021-
 test_cases:
 - expected_values:
+    YUKONXL_MAF_DA11: 5.11
+  response: 142AF1110562001001FF
+- expected_values:
+    YUKONXL_MAF_DA11: 5.39
+  response: 142AF11105620010021B
+- expected_values:
+    YUKONXL_MAF_DA11: 5.61
+  response: 142AF111056200100231
+- expected_values:
     YUKONXL_MAF_DA11: 7.89
   response: 142AF111056200100315
 - expected_values:
