@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     YUKONXL_EOT_DA11_2: 45
   response: 142AF1110462153E55
+- expected_values:
+    YUKONXL_EOT_DA11_2: 96
+  response: 142AF1110462153E88
+- expected_values:
+    YUKONXL_EOT_DA11_2: 97
+  response: 142AF1110462153E89
+- expected_values:
+    YUKONXL_EOT_DA11_2: 98
+  response: 142AF1110462153E8A
