@@ -4,8 +4,14 @@ test_cases:
     YUKONXL_ODO: 209678
   response: 142AF11A0762448F00CCC380
 - expected_values:
-    YUKONXL_ODO: 209682
-  response: 142AF11A0762448F00CCC480
+    YUKONXL_ODO: 209683
+  response: 142AF11A0762448F00CCC4C0
+- expected_values:
+    YUKONXL_ODO: 209684
+  response: 142AF11A0762448F00CCC500
+- expected_values:
+    YUKONXL_ODO: 209732
+  response: 142AF11A0762448F00CCD100
 - expected_values:
     YUKONXL_ODO: null
   response: 142AF11A0762448F0FFFFFFF

@@ -4,8 +4,8 @@ test_cases:
     YUKONXL_LAT_G: 0
   response: 142AF12805624C2F0000
 - expected_values:
-    YUKONXL_LAT_G: 0.00637
-  response: 142AF12805624C2F0004
+    YUKONXL_LAT_G: -0.28033
+  response: 142AF12805624C2FFF50
 - expected_values:
-    YUKONXL_LAT_G: 0.01274
-  response: 142AF12805624C2F0008
+    YUKONXL_LAT_G: -0.00637
+  response: 142AF12805624C2FFFFC
