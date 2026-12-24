@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     YUKONXL_CURRENT_GEAR: -1
   response: 142AF11804621B3002
+- expected_values:
+    YUKONXL_CURRENT_GEAR: 10
+  response: 142AF11804621B300D

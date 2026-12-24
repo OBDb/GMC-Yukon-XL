@@ -4,20 +4,5 @@ test_cases:
     YUKONXL_EOP_ACT: 0
   response: 142AF1110462234500
 - expected_values:
-    YUKONXL_EOP_ACT: 140
-  response: 142AF1110462234523
-- expected_values:
-    YUKONXL_EOP_ACT: 144
-  response: 142AF1110462234524
-- expected_values:
-    YUKONXL_EOP_ACT: 148
-  response: 142AF1110462234525
-- expected_values:
-    YUKONXL_EOP_ACT: 152
-  response: 142AF1110462234526
-- expected_values:
-    YUKONXL_EOP_ACT: 156
-  response: 142AF1110462234527
-- expected_values:
-    YUKONXL_EOP_ACT: 164
-  response: 142AF1110462234529
+    YUKONXL_EOP_ACT: 456
+  response: 142AF1110462234572

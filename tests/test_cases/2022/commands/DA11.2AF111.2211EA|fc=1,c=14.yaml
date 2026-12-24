@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     YUKONXL_MISFIRES_C5_CUR: 0
   response: 142AF111046211EA00
+- expected_values:
+    YUKONXL_MISFIRES_C5_CUR: 0.39216
+  response: 142AF111046211EA01
+- expected_values:
+    YUKONXL_MISFIRES_C5_CUR: 1.17647
+  response: 142AF111046211EA03

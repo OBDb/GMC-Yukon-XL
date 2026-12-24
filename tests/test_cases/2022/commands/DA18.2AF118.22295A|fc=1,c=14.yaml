@@ -1,17 +1,8 @@
 command_id: DA18.2AF118.22295A|fc=1,c=14
 test_cases:
 - expected_values:
-    YUKONXL_TF_T_FLTED: 63
-  response: 142AF1180462295A67
+    YUKONXL_TF_T_FLTED: 60
+  response: 142AF1180462295A64
 - expected_values:
-    YUKONXL_TF_T_FLTED: 64
-  response: 142AF1180462295A68
-- expected_values:
-    YUKONXL_TF_T_FLTED: 65
-  response: 142AF1180462295A69
-- expected_values:
-    YUKONXL_TF_T_FLTED: 66
-  response: 142AF1180462295A6A
-- expected_values:
-    YUKONXL_TF_T_FLTED: 67
-  response: 142AF1180462295A6B
+    YUKONXL_TF_T_FLTED: 72
+  response: 142AF1180462295A70
