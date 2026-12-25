@@ -1,8 +1,8 @@
 command_id: DA18.2AF118.221940|fc=1,c=14
 test_cases:
 - expected_values:
-    YUKONXL_TFT: 60
-  response: 142AF1180462194064
+    YUKONXL_TFT: 16
+  response: 142AF1180462194038
 - expected_values:
     YUKONXL_TFT: 73
   response: 142AF1180462194071
